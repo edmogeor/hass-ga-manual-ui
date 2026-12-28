@@ -19,12 +19,12 @@
     "test:py": "python -B -m pytest tests/ -q"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^26.6.6",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.10",
     "esbuild": "^0.28.2",
-    "jsdom": "^31.0.0",
-    "oxlint": "^1.93.0",
+    "jsdom": "^31.0.1",
+    "oxlint": "^1.95.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
