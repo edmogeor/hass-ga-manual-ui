@@ -1,0 +1,2 @@
+# shortcut: pytest-homeassistant-custom-component still mocks recover_adapter; remove when it supports habluetooth 10.
+habluetooth<10
